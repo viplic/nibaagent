@@ -89,6 +89,8 @@ npm run lint         # eslint
 npm run db:generate  # regenerate SQL from schema changes
 npm run db:migrate   # apply migrations (Neon or local dev DB)
 npm run seed:admin   # create/update the hidden admin user
+npm test             # vitest
+npm run scout -- WIF # token pregled sa dexscreener-a (vise argumenata = tabela)
 ```
 
 ## Still pending (needs external secrets/decisions)
